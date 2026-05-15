@@ -256,7 +256,7 @@ applied → withdrawn  (candidate withdraws)
 
 Shahid Ali  
 GitHub: [shahidalibangash01](https://github.com/shahidalibangash01)  
-LinkedIn: [Shahid Ali](www.linkedin.com/in/shahid-ali-bangash)
+LinkedIn: [Shahid Ali](https://www.linkedin.com/in/shahid-ali-bangash/)
 
 ---
 
